@@ -12,7 +12,7 @@ func Parse(str string) []byte {
 func isMorse(str string) bool {
 	runes := []rune(str)
 	for _, r := range runes {
-		if r != '.' && r != '-' {
+		if r != '.' && r != '-' && r != ' ' {
 			return false
 		}
 	}
